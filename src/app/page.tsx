@@ -84,7 +84,7 @@ export default function Page() {
         >
           <AgentsTitle>наша команда</AgentsTitle>
           <AgentsList className="gap-2 lg:gap-5" />
-          <AgentsLink href="/agents">вся команда агентства</AgentsLink>
+          <AgentsLink href="/agency">вся команда агентства</AgentsLink>
         </Agents>
       </Wrapper>
     </>

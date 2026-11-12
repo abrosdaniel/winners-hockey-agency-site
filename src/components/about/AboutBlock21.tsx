@@ -6,9 +6,9 @@ export default function AboutBlock21() {
           <div className="flex flex-col gap-2">
             <img
               className="rounded-xl object-cover object-top aspect-square lg:aspect-video"
-              src="/assets/img/about/b21-1.png"
+              src="/assets/img/about/b21-1.webp"
             />
-            <p>Сергей Зубов</p>
+            <p>Анвар Гатиятулин</p>
           </div>
           <div className="flex flex-col gap-2">
             <img
@@ -22,23 +22,23 @@ export default function AboutBlock21() {
               className="rounded-xl object-cover object-top aspect-square lg:aspect-video"
               src="/assets/img/about/b21-3.png"
             />
-            <p>Вадим Епанчинцев</p>
+            <p>Андрей Разин</p>
           </div>
           <div className="flex flex-col gap-2">
             <img
               className="rounded-xl object-cover object-top aspect-square lg:aspect-video"
-              src="/assets/img/about/b21-4.png"
+              src="/assets/img/about/b21-4.jpg"
             />
-            <p>Виталий Атюшов</p>
+            <p>Николай Заварухин</p>
           </div>
         </div>
         <div className="flex flex-col gap-5 flex-1">
           <div className="flex flex-col gap-2">
             <img
               className="rounded-xl object-cover object-top aspect-square lg:aspect-video"
-              src="/assets/img/about/b21-5.png"
+              src="/assets/img/about/b21-5.jpg"
             />
-            <p>Вячеслав Буцаев</p>
+            <p>Ярослав Люзенков</p>
           </div>
           <div className="flex flex-col gap-2">
             <img

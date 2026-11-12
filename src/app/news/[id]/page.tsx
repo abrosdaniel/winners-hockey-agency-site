@@ -6,7 +6,7 @@ import { Wrapper } from "@/components/Wrapper";
 import { MenuShape } from "@/components/MenuShape";
 import { Photo } from "@/components/Photo";
 import RecomendateArticle from "@/shared/RecomendateArticle";
-import { sanitizeHtml } from "@/lib/sanitize-html";
+import { sanitizeArticleHtml } from "@/lib/sanitize-html";
 
 interface Props {
   params: Promise<{
@@ -112,7 +112,7 @@ export default async function NewsArticlePage({ params }: Props) {
           position="top"
         />
         <div className="flex flex-col lg:flex-row lg:gap-4">
-          <div className="px-2 lg:px-0 lg:w-4/6">
+          <div className="px-2 lg:px-0 lg:w-4/6 min-w-0">
             {news.type === "exclusive" && (
               <div className="flex flex-wrap gap-4 relative mt-4 lg:mt-6">
                 <h2 className="font-inter font-bold bg-[#FF730A] text-white flex justify-center items-center rounded-full h-fit uppercase px-2 py-1 text-xs lg:text-base">
@@ -124,8 +124,8 @@ export default async function NewsArticlePage({ params }: Props) {
               {news.title}
             </h1>
             <div
-              className="article font-inter font-normal text-base leading-5 text-black lg:text-lg mb-16"
-              dangerouslySetInnerHTML={{ __html: sanitizeHtml(news.article) }}
+              className="article article--full font-inter font-normal text-base leading-5 text-black lg:text-lg mb-16"
+              dangerouslySetInnerHTML={{ __html: sanitizeArticleHtml(news.article) }}
             />
           </div>
           <div className="bg-[#F5F5F5] px-2 py-5 lg:w-2/6 lg:px-7 lg:py-7 flex flex-col gap-5 lg:gap-0 relative">
